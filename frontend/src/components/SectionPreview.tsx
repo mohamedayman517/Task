@@ -290,14 +290,6 @@ const SectionPreview: React.FC<SectionPreviewProps> = ({ section }) => {
         duration: 0.8,
         ease: "easeOut"
       }
-    },
-    hover: {
-      y: -10,
-      boxShadow: "0 25px 50px -12px rgba(79, 70, 229, 0.25)",
-      transition: { 
-        duration: 0.3,
-        ease: "easeOut"
-      }
     }
   };
 
@@ -306,7 +298,6 @@ const SectionPreview: React.FC<SectionPreviewProps> = ({ section }) => {
       className="my-12"
       initial="hidden"
       animate="visible"
-      whileHover="hover"
       variants={sectionVariants}
     >
       {renderSection()}
